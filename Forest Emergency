@@ -1,0 +1,51 @@
+graph TD
+    A[Снижение ущерба от лесных пожаров] --> B[Скорость обнаружения]
+    A --> C[Точность работы системы]
+    A --> D[Эффективность координации]
+    
+    B --> B1[Время от первых сигналов<br>до оповещения МЧС]
+    B --> B2[% ложных срабатываний]
+    B --> B3[Количество пропущенных<br>реальных пожаров]
+    
+    C --> C1[Precision/Recall<br>модели верификации]
+    C --> C2[Точность прогноза<br>распространения огня]
+    C --> C3[Полнота охвата<br>мониторинга территории]
+    
+    D --> D1[Время от оповещения<br>до выезда бригад]
+    D --> D2[Автоматизация<br>отчетности]
+    D --> D3[Снижение нагрузки<br>на операторов]
+    
+    B1 --> T1[Логи системы<br>timestamp алертов]
+    B2 --> T2[Обратная связь<br>операторов МЧС]
+    B3 --> T3[Официальные отчеты<br>МЧС о пожарах]
+    
+    C1 --> T4[ML-модель<br>размеченные данные]
+    C2 --> T5[GIS-данные<br>карты распространения]
+    C3 --> T6[Спутниковые данные<br>покрытие территории]
+    
+    D1 --> T7[Логи координации<br>время ответа]
+    D2 --> T8[База отчетов<br>автоматизированные документы]
+    D3 --> T9[Опросы сотрудников<br>количество ручных действий]
+
+    style A fill:#ff6b6b,color:#fff
+    style B fill:#4ecdc4,color:#fff
+    style C fill:#45b7d1,color:#fff
+    style D fill:#96ceb4,color:#fff
+    style B1 fill:#f9ed69,color:#000
+    style B2 fill:#f9ed69,color:#000
+    style B3 fill:#f9ed69,color:#000
+    style C1 fill:#f9ed69,color:#000
+    style C2 fill:#f9ed69,color:#000
+    style C3 fill:#f9ed69,color:#000
+    style D1 fill:#f9ed69,color:#000
+    style D2 fill:#f9ed69,color:#000
+    style D3 fill:#f9ed69,color:#000
+    style T1 fill:#a8e6cf,color:#000
+    style T2 fill:#a8e6cf,color:#000
+    style T3 fill:#a8e6cf,color:#000
+    style T4 fill:#a8e6cf,color:#000
+    style T5 fill:#a8e6cf,color:#000
+    style T6 fill:#a8e6cf,color:#000
+    style T7 fill:#a8e6cf,color:#000
+    style T8 fill:#a8e6cf,color:#000
+    style T9 fill:#a8e6cf,color:#000
